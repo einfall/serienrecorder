@@ -1,8 +1,7 @@
-##Version 4.8.1-beta (18.11.2026)
+##Version 4.8.3-beta (29.11.2026)
 
 **Bugfix:**
-- Nur "Specials" als Staffelfilter funktioniert jetzt wie erwartet
-- HDD und Timer Symbole werden in der Sendetermine Ansicht wieder angezeigt
+- Das Verhalten bei Staffel 0 und "Episoden ab" ist jetzt wieder wie vorher
 
 Spenden an die Entwickler:
 @einfall: sendet eine PN für den Amazon-Wunschzettel

@@ -628,8 +628,7 @@ class serienRecSendeTermine(serienRecBaseScreen, Screen, HelpableScreen):
 		elif str(season).isdigit():
 			if int(season) == 0 and specialsAllowed:
 				allowed = True
-			elif int(season) or 999999 in markerSeasons:
-				print("[SerienRecorder] Staffel ' %s ' ist in MarkerStaffeln ' %s '" % (season, markerSeasons))
+			elif (int(season) or 999999) in markerSeasons:
 				if int(season) == 0 and str(episode).isdigit():
 					if int(episode) < int(fromEpisode):
 						if seriesName and config.plugins.serienRec.writeLogAllowedEpisodes.value:
