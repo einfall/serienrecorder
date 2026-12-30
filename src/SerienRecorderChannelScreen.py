@@ -498,7 +498,7 @@ class serienRecMainChannelEdit(serienRecBaseScreen, Screen, HelpableScreen):
 			def onDownloadWebChannelsSuccessful(result):
 				self.createWebChannels(result, False)
 				self.database.setChannelListLastUpdate()
-			def onDownloadWebChannelsFailed():
+			def onDownloadWebChannelsFailed(failure=None):
 				self['title'].setText("Fehler beim Laden der Wunschliste-Sender")
 				SRLogger.writeLog("Fehler beim Laden der Senderliste vom SerienServer.", True)
 
@@ -531,7 +531,7 @@ class serienRecMainChannelEdit(serienRecBaseScreen, Screen, HelpableScreen):
 			def onDownloadWebChannelsSuccessful(result):
 				self.createWebChannels(result, True)
 				self.database.setChannelListLastUpdate()
-			def onDownloadWebChannelsFailed():
+			def onDownloadWebChannelsFailed(failure=None):
 				self['title'].setText("Fehler beim Laden der Wunschliste-Sender")
 				SRLogger.writeLog("Fehler beim Laden der Senderliste vom SerienServer.", True)
 

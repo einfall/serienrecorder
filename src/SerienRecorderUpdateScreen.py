@@ -397,7 +397,7 @@ class checkGitHubUpdateScreen(Screen):
 		else:
 			self.downloadError()
 
-	def downloadError(self):
+	def downloadError(self, failure=None):
 		self.stopProgressTimer()
 		Notifications.AddPopup("Der Download der neuen SerienRecorder Version ist fehlgeschlagen.\nDas Update wird abgebrochen.", type=MessageBox.TYPE_INFO, timeout=10)
 		self.close()
