@@ -165,7 +165,7 @@ class serienRecShowSeasonBegins(serienRecBaseScreen, Screen, HelpableScreen):
 				self.transmissions = result
 				self.buildProposalList()
 
-		def onDownloadSeasonBeginsFailed():
+		def onDownloadSeasonBeginsFailed(failure=None):
 			print("[SerienRecorder]: Abfrage beim SerienServer doGetSeasonBegins() fehlgeschlagen")
 
 		import twisted.python.runtime

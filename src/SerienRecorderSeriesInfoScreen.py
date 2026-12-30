@@ -106,7 +106,7 @@ class serienRecShowInfo(serienRecBaseScreen, Screen, HelpableScreen):
 			self.infoText = result
 			self['info'].setText(result)
 
-		def onDownloadSeriesInfoFailed():
+		def onDownloadSeriesInfoFailed(failure=None):
 			self.infoText = None
 			self['info'].setText("Es ist ein Fehler beim Abrufen der Serien-Informationen aufgetreten!")
 

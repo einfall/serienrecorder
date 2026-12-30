@@ -564,7 +564,7 @@ class serienRecShowEpisodeInfo(serienRecBaseScreen, Screen, HelpableScreen):
 		def onDownloadEpisodeInfoSuccessful(result):
 			self['info'].setText(result)
 
-		def onDownloadEpisodeInfoFailed():
+		def onDownloadEpisodeInfoFailed(failure=None):
 			self['info'].setText("Es ist ein Fehler beim Abrufen der Episoden-Informationen aufgetreten!")
 
 		import twisted.python.runtime
